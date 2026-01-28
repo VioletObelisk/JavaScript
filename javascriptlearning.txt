@@ -1,0 +1,53 @@
+Hello Lovely text file
+
+Javascript can output code to many places.
+1. HTML element: uses innerHTML or innerText
+    document.getElementById(id).innerHTML = "<h2>Hello World</h2>";
+        innerHTML changes HTML content of HTML element
+    document.getElementById(id).innerText = "Hello World";
+        innerTExt changes the text of the element
+2. HTML output: uses document.write()
+    document.write(1+1);
+        Rewrites all HTML of website // Use only for testing
+3. Alert Box: uses window.alert()
+    window.alert(1+1);
+        This creates an alert window that displays 
+        The window keyword is optional!
+4. Browser Console: console.log()
+    console.log(1+1);
+        This outputs into the browser console
+
+Syntax Rules!
+    Keywords
+        let
+            Declare values with let
+                let x = 5; 
+            Compute values also with let
+                let z = x + 5
+            Create Variable with let
+                let x;
+                x = 5;
+        const
+
+    
+    Values 
+        Literals- fixed values 
+            Numbers are written with or without decimal
+            Strings can use either '' or ""
+        Variables- variable values, created
+            x,y, blorb, name
+            Must start with a letter, _, or $
+            Can contain digits after the first character
+            Cannot be a reserved keyword (let, const, if, etc.)
+            Are case-sensitive
+    Operators
+        = is the assignment operator
+        +-*/ arethmetic operators 
+    Expressions
+        can contain numbers, variables, and even Strings
+            "John" + " " + "Doe" creates "John Doe"
+
+START BACK ON JS STATEMENTS UNDER SYNTAX
+
+
+
